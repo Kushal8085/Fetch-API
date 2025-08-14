@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Data Fetcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>User Directory</h1>
+            <p>Fetching user data from JSONPlaceholder API</p>
+        </header>
+        
+        <div class="controls">
+            <button id="reloadBtn" class="reload-btn">
+                <span class="btn-icon">🔄</span>
+                Reload Data
+            </button>
+        </div>
+        
+        <div id="loadingSpinner" class="loading">
+            <div class="spinner"></div>
+            <p>Loading user data...</p>
+        </div>
+        
+        <div id="errorMessage" class="error-message hidden">
+            <div class="error-icon">⚠️</div>
+            <h3>Error Loading Data</h3>
+            <p id="errorText"></p>
+            <button id="retryBtn" class="retry-btn">Try Again</button>
+        </div>
+        
+        <div id="userContainer" class="user-container">
+            <!-- User cards will be dynamically inserted here -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
